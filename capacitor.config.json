@@ -1,0 +1,12 @@
+{
+  "appId": "com.abhi.hisabi",
+  "appName": "হিসাবি",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "webContentsDebuggingEnabled": false
+  },
+  "loggingBehavior": "none"
+}
